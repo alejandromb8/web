@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #211947;
+    background: #E9ECF8;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    padding: 16px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #10094A, #170D8F, #3039D9);
+    border-radius: 0 0 16px 16px;
+}
+
+header h1 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+}
+
+.menu > li > a,
+.s {
+    display: block;
+    padding: 10px 20px;
+    font: inherit;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 999px;
+}
+
+.menu > li > a:hover,
+.s:hover {
+    background: #FFFFFF26;
+    border-color: #20D9E8;
+}
+
+.p {
+    position: relative;
+}
+
+.t {
+    display: none;
+    position: absolute;
+    left: 0;
+    min-width: 210px;
+    background: white;
+    border-radius: 12px;
+}
+
+.p:hover > .t,
+.p:focus-within > .t {
+    display: block;
+}
+
+.t a {
+    display: block;
+    padding: 10px;
+    color: #10094A;
+    text-decoration: none;
+}
+
+.t a:hover {
+    background: #E9ECF8;
+    color: #3039D9;
+}
+
+main {
+    flex: 1;
+    width: 92%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.bienvenida {
+    background: white;
+    padding: 32px;
+    border-left: 8px solid #3039D9;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px #10094A40;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    color: white;
+    background: linear-gradient(135deg, #3039D9, #170D8F, #10094A);
+    border-radius: 16px 16px 0 0;
+}
+
+.juego {
+    width: 480px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 32px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(145deg, #10094A, #170D8F);
+    border-radius: 20px;
+    box-shadow: 0 12px 30px #10094A40;
+}
+
+.juego h1 {
+    margin-bottom: 8px;
+}
+
+.instrucciones {
+    margin-bottom: 24px;
+    color: #E9ECF8;
+}
+
+.opciones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.opciones button {
+    flex: 1;
+    height: 58px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #10094A;
+    background: #E9ECF8;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.opciones button:hover {
+    filter: brightness(1.15);
+}
+
+.opciones button:nth-child(2) {
+    background: #20D9E8;
+}
+
+.opciones button:nth-child(3) {
+    color: white;
+    background: #3039D9;
+}
+
+#marcador,
+#ganadas,
+#empatadas,
+#perdidas {
+    display: inline-block;
+    margin: 4px;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 999px;
+}
+
+#marcador {
+    background: #3039D9;
+}
+
+#ganadas {
+    background: #1E9E5A;
+}
+
+#empatadas {
+    color: #10094A;
+    background: #E9ECF8;
+}
+
+#perdidas {
+    background: #E23636;
+}
+
+#resultado {
+    margin-top: 24px;
+    padding: 16px;
+    background: #08062D;
+    border: 2px solid #3039D9;
+    border-radius: 12px;
+}
+
+#resultado h2 {
+    margin-bottom: 13px;
+    color: #20D9E8;
+}
+
+#resultado p {
+    margin-bottom: 6px;
+    font-family: "Courier New", monospace;
+}
+
+#mensaje {
+    margin-top: 13px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #20D9E8;
+}

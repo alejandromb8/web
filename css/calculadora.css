@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #211947;
+    background: #E9ECF8;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    padding: 1rem;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #10094A, #170D8F, #3039D9);
+    border-radius: 0 0 16px 16px;
+}
+
+header h1 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+}
+
+.menu > li > a,
+.s {
+    display: block;
+    padding: 10px 20px;
+    font: inherit;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 999px;
+}
+
+.menu > li > a:hover,
+.s:hover {
+    background: #FFFFFF26;
+    border-color: #20D9E8;
+}
+
+.p {
+    position: relative;
+}
+
+.t {
+    display: none;
+    position: absolute;
+    left: 0;
+    min-width: 210px;
+    background: white;
+    border-radius: 12px;
+}
+
+.p:hover > .t,
+.p:focus-within > .t {
+    display: block;
+}
+
+.t a {
+    display: block;
+    padding: 10px;
+    color: #10094A;
+    text-decoration: none;
+}
+
+.t a:hover {
+    background: #E9ECF8;
+    color: #3039D9;
+}
+
+main {
+    flex: 1;
+    width: min(900px, 92%);
+    margin: 2.5rem auto;
+}
+
+.bienvenida {
+    background: white;
+    padding: 2rem;
+    border-left: 8px solid #3039D9;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px #10094A40;
+}
+
+.bienvenida h1 {
+    color: #170D8F;
+}
+
+.bienvenida h2 {
+    color: #3039D9;
+    font-weight: normal;
+    margin-bottom: 1rem;
+}
+
+.bienvenida > p::first-letter {
+    font-size: 2.6em;
+    font-weight: bold;
+    color: #170D8F;
+    float: left;
+    line-height: 1;
+    margin-right: 0.15em;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    color: white;
+    background: linear-gradient(135deg, #3039D9, #170D8F, #10094A);
+    border-radius: 16px 16px 0 0;
+}
+
+.seccion-calculadora {
+    text-align: center;
+}
+
+.seccion-calculadora h1 {
+    color: #170D8F;
+    margin-bottom: 1.2rem;
+}
+
+.calculadora {
+    margin: 0 auto;
+    padding: 14px;
+    width: 340px;
+    max-width: 100%;
+    background: linear-gradient(145deg, #10094A, #170D8F);
+    border-collapse: separate;
+    border-spacing: 8px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px #10094A40;
+}
+
+#pantalla {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-family: "Courier New", monospace;
+    font-size: 2rem;
+    text-align: right;
+    color: #20D9E8;
+    background: #08062D;
+    border: 2px solid #3039D9;
+    border-radius: 12px;
+}
+
+.calculadora button {
+    width: 100%;
+    height: 58px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #10094A;
+    background: #E9ECF8;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.calculadora button:hover {
+    filter: brightness(1.15);
+}
+
+.calculadora .operador {
+    color: white;
+    background: #3039D9;
+}
+
+.calculadora .igual {
+    background: #20D9E8;
+}
+
+.calculadora .borrar {
+    color: white;
+    background: #E23636;
+}
