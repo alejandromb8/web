@@ -5,30 +5,64 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Piedra, papel o tijera</title>
     <link rel="stylesheet" href="css/juego.css" />
-    <script src="js/juego.js"></script>
+    <script src="js/juego.js" defer></script>
 </head>
 <body>
+
+    <header>
+        <h1>Presentación de la Web</h1>
+
+        <nav aria-label="Menú principal">
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+
+                <li class="p">
+                    <button class="s" type="button">Páginas</button>
+
+                    <ul class="t">
+                        <li><a href="Horario.html">Horario</a></li>
+                        <li><a href="horas.html">Horas</a></li>
+                        <li><a href="formulario.html">Formulario</a></li>
+                        <li><a href="calculadora.html">Calculadora</a></li>
+                        <li><a href="ejemplo1_js.html">ejemplo1_js</a></li>
+                        <li><a href="PiedraPapelTijera.html">Piedra, Papel o Tijera</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
     <main>
-        <h1>Piedra, papel o tijera</h1>
-        <p class="instrucciones">Elige una opción y juega contra la máquina.</p>
+        <section class="juego">
+            <h2>Piedra, papel o tijera</h2>
 
-        <div class="opciones">
-            <button type="button" onclick="juego('piedra')">Piedra</button>
-            <button type="button" onclick="juego('papel')">Papel</button>
-            <button type="button" onclick="juego('tijera')">Tijera</button>
-        </div>
+            <p class="instrucciones">
+                Elige una opción y juega contra la máquina.
+            </p>
 
-        <p id="marcador">Partidas jugadas: 0</p>
-        <p id="ganadas">Ganadas: 0</p>
-        <p id="empatadas">Empates: 0</p>
-        <p id="perdidas">Derrotas: 0</p>
+            <div class="opciones">
+                <button type="button" onclick="juego('piedra')">Piedra</button>
+                <button type="button" onclick="juego('papel')">Papel</button>
+                <button type="button" onclick="juego('tijera')">Tijera</button>
+            </div>
 
-        <section id="resultado">
-            <h2>Resultado</h2>
-            <p id="jugada-jugador">Tu jugada aparecerá aquí.</p>
-            <p id="jugada-maquina">La jugada de la máquina aparecerá aquí.</p>
-            <p id="mensaje"></p>
+            <p id="marcador">Partidas jugadas: 0</p>
+            <p id="ganadas">Ganadas: 0</p>
+            <p id="empatadas">Empates: 0</p>
+            <p id="perdidas">Derrotas: 0</p>
+
+            <section id="resultado">
+                <h2>Resultado</h2>
+                <p id="jugada-jugador">Tu jugada aparecerá aquí.</p>
+                <p id="jugada-maquina">La jugada de la máquina aparecerá aquí.</p>
+                <p id="mensaje"></p>
+            </section>
         </section>
     </main>
+
+    <footer>
+        <p>Mi web</p>
+    </footer>
+
 </body>
 </html>
