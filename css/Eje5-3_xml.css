@@ -1,0 +1,52 @@
+/* El contenedor principal actúa como la tabla */
+hardwareCatalog {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* Cada <item> actúa como una fila de la tabla */
+item {
+    display: table-row;
+    background-color: #ffffff;
+}
+
+/* Efecto cebra opcional para distinguir mejor las filas */
+item:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* El atributo id y cada etiqueta hija actúan como celdas */
+item::before, tipo, marca, modelo, especificaciones {
+    display: table-cell;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    vertical-align: middle;
+}
+
+/* Estilos específicos de cada columna (manteniendo los requisitos) */
+item::before {
+    content: attr(id);
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+    width: 50px;
+}
+
+tipo {
+    color: blue;
+}
+
+marca {
+    color: green;
+}
+
+modelo {
+    color: purple;
+}
+
+especificaciones {
+    font-style: italic;
+}

@@ -1,0 +1,50 @@
+/* Estilo general del catálogo */
+catalog {
+    display: block;
+    background-color: #f2f2f2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    padding: 20px;
+}
+
+/* Estilo para cada libro */
+book {
+    display: block;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+/* Título del libro */
+title {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+/* Autor */
+author {
+    display: block;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Año */
+year {
+    display: block;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Editorial */
+publisher {
+    display: block;
+    font-size: 14px;
+    color: #666;
+}

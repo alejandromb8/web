@@ -1,0 +1,31 @@
+<xml>
+    <tienda>
+        <producto id="1">
+            <codigo>0001</codigo>
+            <nombre>A3-22</nombre>
+            <descripcion>Audi a3 del 2022</descripcion>
+            <precio>20</precio>
+            <categoria>compacto</categoria>
+            <stock>10</stock>
+            <imagen> <img src=""></img></imagen>
+        </producto>
+        <producto id="2">
+            <codigo>0002</codigo>
+            <nombre>A7-20</nombre>
+            <descripcion>Audi a7 del 2020</descripcion>
+            <precio>25</precio>
+            <categoria>sedan</categoria>
+            <stock>15</stock>
+            <imagen><img src=""></img></imagen>
+        </producto>
+        <producto id="3">
+            <codigo>0003</codigo>
+            <nombre>Q8-24</nombre>
+            <descripcion>Audi q8 del 2024</descripcion>
+            <precio>30</precio>
+            <categoria>suv</categoria>
+            <stock>5</stock>
+            <imagen><img src=""></img></imagen>
+        </producto>
+    </tienda>
+</xml>
